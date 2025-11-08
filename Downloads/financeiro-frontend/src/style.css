@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --navy: #0f2650;
+  --blue: #2563eb;
+  --light-bg: #f5f6fa;
+  --white: #ffffff;
+  --gray: #e5e7eb;
+  --green: #10b981;
+  --red: #ef4444;
+  --purple: #4f46e5;
+  --radius: 12px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--light-bg);
+  color: #111827;
+}
+
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: var(--navy);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.sidebar h2 {
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.sidebar a {
+  width: 100%;
+  text-align: center;
+  color: #c7d2fe;
+  padding: 10px 0;
+  margin-bottom: 10px;
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar .router-link-active {
+  background-color: var(--blue);
+  color: white;
+}
+
+.main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.card {
+  background-color: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+button,
+a.btn {
+  background-color: var(--blue);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+button:hover,
+a.btn:hover {
+  background-color: #1d4ed8;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--gray);
+  margin-bottom: 10px;
+  background-color: var(--white);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--navy);
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+}
+
+.login-box {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 350px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 1rem;
+  color: var(--navy);
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--gray);
+}
+
+.login-box a {
+  display: block;
+  background-color: var(--blue);
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: var(--radius);
+  margin-top: 5px;
+  transition: background 0.2s;
+}
+
+.login-box a:hover {
+  background-color: #1e40af;
+}
+
+.atalhos-lista {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.atalhos-lista li {
+  margin-bottom: 6px;
+}
+
+.atalhos-lista a {
+  color: #4b0082;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.atalhos-lista a:hover {
+  text-decoration: underline;
+  color: var(--blue);
+}
+
+.page-center {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  max-width: 800px;
+  margin: 50px auto;
+  gap: 20px;
+}
+
+.page-center h1,
+.page-center h2 {
+  color: var(--navy);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.relatorio-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  width: 100%;
+}
+
+.form-box {
+  margin: 0 auto;
+  max-width: 600px;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.8rem;
+}
+
+.form-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-box label {
+  font-weight: 500;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.form-box input,
+.form-box select {
+  padding: 12px;
+  border: 1px solid var(--gray);
+  border-radius: var(--radius);
+  background-color: #fff;
+}
+
+.form-box button {
+  background-color: var(--blue);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: var(--radius);
+  font-weight: 500;
+  margin-top: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.form-box button:hover {
+  background-color: var(--purple);
+}
